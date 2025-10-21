@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: alpha-service
+  title: alpha-service
+  annotations:
+    github.com/project-slug: rhdh-skillz/alpha-service
+    backstage.io/kubernetes-id: alpha-service
+    argocd/app-name: alpha-service-rhdh
+  tags:
+    - quarkus
+    - java
+    - maven
+spec:
+  type: service
+  owner: superusers
+  lifecycle: experimental
